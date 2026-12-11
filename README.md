@@ -4,7 +4,7 @@ A classic arcade-style shooting game where you control a spaceship and defend ag
 
 ## 📸 Gamep Screenshot
 
-![Space Invaders Gameplay](screenshots/gameplay.png)
+![Space Invaders Gameplay](gameplay.png)
 
 ## 🎮 Live Demo
 
