@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Space Invaders</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="cabinet">
+    <header>
+      <h1>Space Invaders</h1>
+      <p class="stats">
+        <span>Score <strong id="score">0000</strong></span>
+        <span>Best <strong id="best">0000</strong></span>
+        <span>Wave <strong id="wave">1</strong></span>
+        <span>Lives <strong id="lives">3</strong></span>
+      </p>
+    </header>
+
+    <div class="stage">
+      <canvas id="game" width="840" height="680" aria-label="Space Invaders playfield"></canvas>
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">Space Invaders</h2>
+        <p id="overlay-text">
+          Move with the left and right arrow keys. Press Space to shoot.
+          Destroy the aliens before they reach your ship.
+        </p>
+        <button id="action-btn" type="button">Start</button>
+      </div>
+    </div>
+
+    <p class="help">← → move · Space shoot</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
